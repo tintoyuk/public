@@ -7,42 +7,76 @@
 <style>
   body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1d1d1f; background: #fff; }
   @media (prefers-color-scheme: dark) { body { color: #f5f5f7; background: #111; } a { color: #6cb4ff; } }
-  h1 { font-size: 1.8rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+  h1 { font-size: 1.8rem; } h2 { font-size: 1.15rem; margin-top: 2rem; } h3 { font-size: 1rem; margin-top: 1.5rem; }
 </style>
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><strong>Adaptive Training Planner</strong> (the "app"), by Samuel Cadby. Last updated: 18 November 2026.</p>
+<p><strong>Adaptive Training Planner</strong> (the "app"), by Samuel Cadby. Last updated: 4 December 2026.</p>
 
-<p>The short version: the app works out your training plan on your own iPhone. I don't run any servers for it, I don't have accounts, and I can't see your data.</p>
+<p>The short version: the app works out your training plan on your own iPhone. I don't run any servers for it, it has no accounts, and the app sends none of your data to me.</p>
 
 <h2>What the app uses</h2>
 <ul>
-  <li><strong>Apple Health.</strong> With your permission, the app reads workouts, heart rate, heart rate variability, resting heart rate and sleep to work out your training load and readiness. Release builds only read from Health; they never write to it.</li>
-  <li><strong>Calendars.</strong> With your permission, the app writes your planned sessions to a calendar you choose, and reads that calendar to keep it in step. It doesn't read your other calendars' events for any other purpose.</li>
+  <li><strong>Apple Health.</strong> With your permission, the app on your iPhone reads the following, including in the background when new data arrives:
+    <ul id="health-data">
+      <li>workouts: their type, times, distance and the app and device that recorded them, with heart rate during workouts, active energy and cycling power</li>
+      <li>effort scores (the ones you give, and Apple's estimates)</li>
+      <li>sleep and its stages, heart rate variability, resting heart rate, respiratory rate and sleeping wrist temperature</li>
+      <li>body mass (kept on your iPhone; your plan doesn't use it yet)</li>
+      <li>date of birth and biological sex</li>
+    </ul>
+    It uses them to work out your training load, your readiness and suggested thresholds (such as your maximum heart rate), and to plan your week. It keeps a copy of what it reads on your iPhone. Release builds only read from Health; they never write to it.</li>
+  <li><strong>Calendars.</strong> With your permission (iOS asks for full access), the app:
+    <ul>
+      <li>lists your calendars by name, so that you can choose which to use;</li>
+      <li>reads the calendars used to find free time, which is all of them until you change it, and any you mark as blocking whole days. It reads when events start and end, whether they last all day, whether they show as busy or free, and the link that marks the app's own events. It doesn't read titles, notes, places or guests;</li>
+      <li>writes your accepted sessions, and a note on days without training, to one training calendar that it creates or that you choose. It changes and removes only the events it added, in a calendar it created as in one you already had; an event you add yourself is never changed or removed.</li>
+    </ul>
+    The notes on these events say why a session or rest day was planned, which can include your readiness score.</li>
+  <li><strong>Apple Watch.</strong> With your permission, the app sends your accepted sessions for the next 7 days to the Workout app on your Apple Watch, with their names, timed steps and heart rate zones.</li>
   <li><strong>Notifications.</strong> With your permission, the app sends local reminders and alerts. They are created on your device, not by a server.</li>
-  <li><strong>What you enter.</strong> Your objectives, availability, settings, check-ins (how you feel, illness or injury) and workout ratings.</li>
+  <li><strong>What you enter.</strong> Your objectives, training times and limits, session templates, blackout dates and blocked activities, settings, check-ins (how you feel, soreness, illness or injury, and notes) and workout ratings.</li>
 </ul>
 
 <h2>Where your data goes</h2>
-<p>Everything is processed and stored on your device. The app has no analytics, no advertising, no tracking and no third-party services, and your data is never sent to me or to anyone else.</p>
-<p>If you turn on iCloud sync, the app's own data is stored in your private iCloud (CloudKit) database so it can appear on your other devices. That data belongs to you and sits in your Apple account; I can't access it. It's covered by Apple's own privacy terms.</p>
+<p>The app has no analytics, no advertising, no tracking and no third-party services, and it never sends your data to me. Your data is stored on your device and goes elsewhere only in the ways described here.</p>
+
+<h3>iCloud</h3>
+<p>When your device is signed in to iCloud, the app keeps its data in your private iCloud (CloudKit) database so that it can appear on your other devices. This happens unless you turn it off for the app in the iCloud section of the iOS Settings app. It includes:</p>
+<ul>
+  <li>what you enter, and your plans and proposed changes with their reasons;</li>
+  <li>your settings, including your date of birth, biological sex, maximum and resting heart rate and cycling threshold power, and suggested changes to those thresholds with the figures behind them;</li>
+  <li>the apps and devices set up as sources of Health data;</li>
+  <li>daily summaries worked out from Health data: training load, and your readiness score with the lines that explain it, such as how long you slept.</li>
+</ul>
+<p>The copy of your Health records (workouts, sleep, heart rate and the other readings) stays on your iPhone and is not synced. What is in iCloud belongs to you and sits in your Apple account; I can't access it. It's covered by Apple's own privacy terms.</p>
+
+<h3>Your calendar</h3>
+<p>Events in your training calendar are stored and synced by whichever account holds that calendar (iCloud or Google, for example), under that provider's terms. Anyone you share the calendar with can see them.</p>
+
+<h3>On-device language model</h3>
 <p>Where Apple Intelligence is available, any language-model features run on your device with Apple's on-device model.</p>
 
-<h2>Exports</h2>
-<p>The app can export your data or a diagnostic file through the iOS share sheet. This only happens when you ask for it, and the file goes wherever you choose to send it.</p>
+<h3>Files you export</h3>
+<p>The app can make these files, only when you ask, and shares them through the iOS share sheet. Each goes wherever you choose to send it.</p>
+<ul>
+  <li>A backup of what you entered and your settings (including thresholds, and check-ins with any illness, injury or notes), with your current plan.</li>
+  <li>A diagnostic file showing why a plan came out as it did: settings and thresholds, your readiness score, whether you've reported illness or injury, any soreness by region from a check-in of today or yesterday, planned sessions and their reasons, the times you're busy (without event titles) and recent workouts as activity, time, load and effort, with the number of earlier ones that count towards a training split. It holds no heart rate or sleep records.</li>
+  <li>A report of which apps write which kinds of data to Health, with counts and dates.</li>
+</ul>
 
 <h2>Apple's TestFlight and App Store</h2>
-<p>If you install the app through TestFlight or the App Store, Apple may collect crash reports and usage information under its own policies. I don't receive your personal data from this. Apple's policy is at <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
+<p>If you install the app through TestFlight or the App Store, Apple may collect crash reports and usage information under its own policies, and may pass some of it to me: crash reports and usage figures, and, through TestFlight, your name and email address if I invited you with them and any feedback you choose to send, including screenshots, which show whatever was on screen. I use this only to fix and improve the app. Apple's policy is at <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
 
 <h2>Keeping and deleting your data</h2>
-<p>Your data stays on your device until you delete it. Deleting the app removes the data stored on the device. Data in your iCloud account is removed from Settings &gt; [your name] &gt; iCloud &gt; Manage Storage. You can withdraw Health, Calendar and Notification access at any time in the iOS Settings app.</p>
+<p>The app removes old plan proposals and change history after about 90 days; the rest stays until you delete it. The data on your device is included in your device backups, such as iCloud Backup, if you have them turned on. Deleting the app removes the data it stored on that device. It doesn't remove events the app added to your calendar, which you can delete in the Calendar app, or data in your iCloud account, which you can remove in the iOS Settings app under your name &gt; iCloud &gt; Manage Storage. You can withdraw Health, Calendar and Notification access at any time in the iOS Settings app; that stops further access, but doesn't delete what the app already holds.</p>
 
 <h2>Health data</h2>
-<p>Health data is never used for advertising, marketing or data mining, and is never sold or shared with anyone.</p>
+<p>Health data, and anything worked out from it, is never used for advertising, marketing or data mining, and is never sold. The app never sends it to me or to any service of mine. It goes only where this policy describes: your own devices and iCloud account, your training calendar (the readiness score in event notes), your Apple Watch (scheduled workouts), and the files and TestFlight feedback you choose to send.</p>
 
 <h2>Children</h2>
-<p>The app isn't directed at children under 13 and doesn't knowingly collect data from them (it collects no data at all).</p>
+<p>The app isn't directed at children under 13 and doesn't knowingly collect data from them (the app sends no data to me at all).</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the date above will change with it.</p>
