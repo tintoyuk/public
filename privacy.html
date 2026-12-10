@@ -15,19 +15,27 @@
 <p>Effective: 10 December 2026. Publisher: Sam Cadby. Contact: <a href="mailto:privacy@samthegeek.com">privacy@samthegeek.com</a>.</p>
 
 <h2>In short</h2>
-<p>Teach-o-tron has no accounts, no adverts and no analytics, and it does not track you. The topics you ask about are sent to an AI service to write your course. Everything else stays on your phone.</p>
+<p>Teach-o-tron has no accounts, no adverts and no analytics, and it does not track you. The topics you ask about are sent to an AI service to write your course. Our server also records a small amount of usage data against a random code for your installation: how many requests it makes each day and the estimated cost of writing your courses each month. Your saved courses, listening progress and settings stay on your phone.</p>
 
 <h2>What the app sends off your phone</h2>
 <p>The app asks for your permission before it first sends anything for writing a course.</p>
 <ul>
   <li><strong>Your course request.</strong> The topic you type, plus the level, tone and length you choose, and any earlier course you build on. These are sent to our proxy server, which passes them to Anthropic's Claude service to write the course. The text Claude returns is sent back to your phone. Please do not put sensitive personal information in a topic.</li>
-  <li><strong>A random device identifier.</strong> The app creates a random code the first time it runs and sends it with each request. We use it only to apply daily usage limits. It is not linked to your name, email address or Apple account, and it is not shared for advertising.</li>
+  <li><strong>A random device identifier.</strong> The app creates a random code the first time it runs and sends it with each request. We use it only to record the usage data described below. It is not linked to your name, email address or Apple account, and it is not shared for advertising.</li>
   <li><strong>Technical data.</strong> Our hosting provider, Cloudflare, handles requests to the proxy and, like any web host, may process your IP address and request details to deliver the service and protect it from abuse. We do not use this to identify you.</li>
 </ul>
 
+<h2>Usage data we record</h2>
+<p>Writing courses with AI costs us money for every request, so our server records the following against your random device identifier:</p>
+<ul>
+  <li><strong>Daily request count.</strong> How many requests for course writing your installation has made that day. We use it to apply daily limits, which protect the service from misuse and runaway costs.</li>
+  <li><strong>Monthly cost estimate.</strong> The AI service reports how much text each request used, measured in "tokens" (small pieces of words). Our server turns that into an estimated cost in US dollars and adds it to a running total for the calendar month, in Coordinated Universal Time (UTC). The app shows you this total in Settings, under "This month". We store only the month and the total, not a history of your requests.</li>
+</ul>
+<p>Usage data does not include your topics or the text of your courses. It does not record what you listen to or how you move around the app. We do not use it for advertising, profiling or tracking.</p>
+
 <h2>Who receives it</h2>
 <ul>
-  <li><strong>Cloudflare, Inc.</strong> hosts the proxy. See <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</li>
+  <li><strong>Cloudflare, Inc.</strong> hosts the proxy and stores the usage data. See <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>.</li>
   <li><strong>Anthropic PBC</strong> processes your course request to write the course. See <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>. Anthropic's commercial terms say that data sent through its API is not used to train its models by default; check their current terms for retention details.</li>
 </ul>
 <p>We use these providers only to run the app, under their terms, which require them to protect the data to a standard at least equal to the one in this policy.</p>
@@ -38,13 +46,14 @@
 
 <h2>How long we keep data</h2>
 <ul>
-  <li>The usage counters linked to the random device identifier expire automatically after about a day.</li>
+  <li>Daily request counts expire automatically after about a day.</li>
+  <li>The monthly cost estimate is deleted when the calendar month ends (UTC).</li>
   <li>If you email us, for example to report a course, we receive your email address and what you write. We keep it only as long as we need to deal with it.</li>
   <li>We do not keep a copy of your course requests or the courses. Cloudflare and Anthropic keep data according to their own policies, linked above.</li>
 </ul>
 
 <h2>Your choices and rights</h2>
-<p>You can withdraw your permission at any time in the app under Settings, Privacy, after which nothing more is sent unless you agree again. Because we do not know who you are and hold no account for you, we generally cannot look up data about you. If you are in the UK or EU and want to ask about your rights, such as access or deletion, write to the contact address above and we will help where we can. You can also complain to your data protection authority, such as the Information Commissioner's Office in the UK.</p>
+<p>You can withdraw your permission at any time in the app under Settings, Privacy, after which nothing more is sent unless you agree again. Usage data already recorded is deleted on the schedule above. Because we do not know who you are and hold no account for you, we generally cannot look up data about you. If you are in the UK or EU and want to ask about your rights, such as access or deletion, write to the contact address above and we will help where we can. You can also complain to your data protection authority, such as the Information Commissioner's Office in the UK.</p>
 
 <h2>Children</h2>
 <p>Teach-o-tron is not aimed at children under 13 and we do not knowingly collect their data.</p>
