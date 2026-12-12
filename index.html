@@ -12,7 +12,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><strong>Adaptive Training Planner</strong> (the "app"), by Samuel Cadby. Last updated: 4 December 2026.</p>
+<p><strong>Adaptive Training Planner</strong> (the "app"), by Samuel Cadby. Last updated: 12 December 2026.</p>
 
 <p>The short version: the app works out your training plan on your own iPhone. I don't run any servers for it, it has no accounts, and the app sends none of your data to me.</p>
 
@@ -20,13 +20,17 @@
 <ul>
   <li><strong>Apple Health.</strong> With your permission, the app on your iPhone reads the following, including in the background when new data arrives:
     <ul id="health-data">
-      <li>workouts: their type, times, distance and the app and device that recorded them, with heart rate during workouts, active energy and cycling power</li>
+      <li>workouts: their type, times, distance and the app and device that recorded them, with heart rate during workouts, active energy and cycling power, and resting energy during a workout, to show the calories of a session in its detail</li>
+      <li>walking and running, cycling and rowing distance during a workout, and cycling speed and cadence, to show pace, speed and cadence in its detail</li>
+      <li>running power, stride length, vertical oscillation and ground contact time during a run, and step counts during a run to work out its cadence, to show them in its detail</li>
+      <li>swimming distance and stroke counts, to show a swim's pace, strokes and SWOLF in its detail</li>
+      <li>workout routes: the GPS path of an outdoor run, ride or walk, to draw it on a map in its detail</li>
       <li>effort scores (the ones you give, and Apple's estimates)</li>
       <li>sleep and its stages, heart rate variability, resting heart rate, respiratory rate and sleeping wrist temperature</li>
       <li>body mass (kept on your iPhone; your plan doesn't use it yet)</li>
       <li>date of birth and biological sex</li>
     </ul>
-    It uses them to work out your training load, your readiness and suggested thresholds (such as your maximum heart rate), and to plan your week. It keeps a copy of what it reads on your iPhone. Release builds only read from Health; they never write to it.</li>
+    It uses them to work out your training load, your readiness and suggested thresholds (such as your maximum heart rate), and to plan your week. It keeps a copy of what it reads on your iPhone, except the readings during a workout that its detail shows (heart rate, power, pace, speed, cadence, running form, swimming strokes and calories) and the route it shows on a map, which are read again each time you open it and not kept. The map's picture comes from Apple's map service, which can tell roughly which area is being shown; the route's own locations are not sent to it or to me. Release builds only read from Health; they never write to it.</li>
   <li><strong>Calendars.</strong> With your permission (iOS asks for full access), the app:
     <ul>
       <li>lists your calendars by name, so that you can choose which to use;</li>
